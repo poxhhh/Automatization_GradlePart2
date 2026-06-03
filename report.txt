@@ -1,0 +1,3 @@
+Project Name: Borozniak_Project
+File Name: text.txt
+File Size: 5198 bytes
